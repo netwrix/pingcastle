@@ -8,7 +8,7 @@ namespace PingCastle.Healthcheck
 
         private static readonly DateTime FileTimeEpoch = new DateTime(1601, 1, 1, 1, 0, 0, DateTimeKind.Utc);
 
-        private const int FakePasswordChangeToleranceSeconds = 5; // FILETIME rounding tolerance
+        private const int FakePasswordChangeToleranceSeconds = 10; // FILETIME rounding tolerance
 
         public static bool IsFakePasswordChange(DateTime pwdLastSet, DateTime realPwdChangeDate)
         {
